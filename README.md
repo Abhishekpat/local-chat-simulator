@@ -2,7 +2,7 @@
 
 A modern, real-time chat application built with React, TypeScript, and Supabase. Users can join a shared chat room, send messages instantly, and see live updates from other participants — all powered by Supabase's real-time PostgreSQL subscriptions.
 
-**Live Demo:** [https://local-chat-simulator.netlify.app](https://local-chat-simulator.netlify.app)
+**Live Demo:** [https://local-chat-simulator.netlify.app](https://local-chat-simul.netlify.app/)
 
 ---
 

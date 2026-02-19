@@ -68,7 +68,7 @@ local-chat-simulator/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/abhishek/local-chat-simulator.git
+git clone https://github.com/Abhishekpat/local-chat-simulator.git
 cd local-chat-simulator
 ```
 

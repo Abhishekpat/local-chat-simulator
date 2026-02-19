@@ -1,0 +1,5 @@
+{
+  "name": "Local Chat Simulator",
+  "description": "A high-fidelity, local-first messaging application that simulates a chat environment using browser localStorage. It features instant message delivery, persistent history, auto-scrolling, and a clean, modern UI.",
+  "requestFramePermissions": []
+}
